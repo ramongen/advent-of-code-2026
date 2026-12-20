@@ -5,7 +5,6 @@ const lines = input.split('\r\n')
 
 function cheapestInstruction() {
     const line = lines.join("")
-    console.log(line.length)
 
     for (let p = 1; p <= line.length; p++) {
         const chunks = []
